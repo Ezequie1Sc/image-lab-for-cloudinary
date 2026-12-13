@@ -1,6 +1,6 @@
 {
   "author": "Orlando Ezequiel Salazar Cruz",
-  "generatedAtUtc": "2026-12-13T04:22:45.495Z",
+  "generatedAtUtc": "2026-12-13T18:39:18.302Z",
   "browser": "Google Chrome",
   "browserVersion": "159.0.8154.58",
   "viewport": "1920x1080",
@@ -8,64 +8,249 @@
   "deliveryMechanism": "Angular 22 SPA served from local production build fetching live res.cloudinary.com/demo payloads via CORS fetch() + blob: ObjectURL.",
   "captures": [
     {
-      "file": "benchmarks/complementary/screenshots/fig6-chrome-sample-f-auto.png",
+      "file": "benchmarks/complementary/screenshots/fig6-chrome-sample-es.png",
+      "language": "es",
       "asset": "sample",
-      "transformation": "c_limit,w_800/q_auto/f_auto"
+      "transformation": "c_limit,w_800/q_auto/f_auto",
+      "verifiedDom": {
+        "urlPreview": "",
+        "comparatorImages": [
+          {
+            "alt": "Fotografía en primer plano de flores botánicas alojada en el cloud demo de Cloudinary",
+            "naturalWidth": 800,
+            "naturalHeight": 533,
+            "srcScheme": "blob:"
+          },
+          {
+            "alt": "Fotografía en primer plano de flores botánicas alojada en el cloud demo de Cloudinary",
+            "naturalWidth": 864,
+            "naturalHeight": 576,
+            "srcScheme": "blob:"
+          }
+        ],
+        "metricsSummary": "Métricas reales de optimización Medidas directamente a partir de los Blob descargados y las cabeceras Content-Type recibidas por el navegador. Resultados medidos Tamaño original 117.4 KiB JPEG ·864 × 576 Tamaño optimizado 34.8 KiB AVIF ·800 × 533 Bytes ahorrados -82.7 KiB Por cada imagen entregada Reducción 70.4% Respecto a la original Comparación del tamaño de archivos Tamaño original 117.4 KiB Tamaño optimizado 34.8 KiB El tamaño refleja los bytes del contenido Blob descargado desde Cloudinary. El tamaño transferido por red puede variar según cabeceras HTTP o caché. Incluye ahorro por compresión y por redimensionamiento."
+      },
+      "originalResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/sample",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "contentLengthHeader": "120253",
+        "receivedBodyBytes": 120253
+      },
+      "optimizedResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
+        "status": 200,
+        "contentType": "image/avif",
+        "contentLengthHeader": "35594",
+        "receivedBodyBytes": 35594
+      }
     },
     {
-      "file": "benchmarks/complementary/screenshots/fig7-chrome-vieste-resized.png",
+      "file": "benchmarks/complementary/screenshots/fig6-chrome-sample-en.png",
+      "language": "en",
+      "asset": "sample",
+      "transformation": "c_limit,w_800/q_auto/f_auto",
+      "verifiedDom": {
+        "urlPreview": "",
+        "comparatorImages": [
+          {
+            "alt": "Close-up photograph of vibrant botanical flowers hosted on Cloudinary demo cloud",
+            "naturalWidth": 800,
+            "naturalHeight": 533,
+            "srcScheme": "blob:"
+          },
+          {
+            "alt": "Close-up photograph of vibrant botanical flowers hosted on Cloudinary demo cloud",
+            "naturalWidth": 864,
+            "naturalHeight": 576,
+            "srcScheme": "blob:"
+          }
+        ],
+        "metricsSummary": "Real Optimization Metrics Measured directly from fetched browser Blob payloads and Content-Type response headers. Measured results Original file size 117.4 KiB JPEG ·864 × 576 Optimized file size 34.8 KiB AVIF ·800 × 533 Bytes saved -82.7 KiB Per image delivery Reduction 70.4% Relative to original File size comparison Original file size 117.4 KiB Optimized file size 34.8 KiB Payload size reflects decoded Blob bytes fetched from Cloudinary. Transfer size over HTTP may be slightly smaller due to transport headers/caching. Includes both compression and dimension resizing savings."
+      },
+      "originalResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/sample",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "contentLengthHeader": "120253",
+        "receivedBodyBytes": 120253
+      },
+      "optimizedResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
+        "status": 200,
+        "contentType": "image/avif",
+        "contentLengthHeader": "35594",
+        "receivedBodyBytes": 35594
+      }
+    },
+    {
+      "file": "benchmarks/complementary/screenshots/fig7-chrome-vieste-resized-es.png",
+      "language": "es",
       "asset": "vieste_italy",
-      "transformation": "c_limit,w_800/q_auto/f_auto"
+      "transformation": "c_limit,w_800/q_auto/f_auto",
+      "verifiedDom": {
+        "urlPreview": "",
+        "comparatorImages": [
+          {
+            "alt": "Edificios históricos de piedra blanca frente al mar en Vieste, Italia",
+            "naturalWidth": 800,
+            "naturalHeight": 534,
+            "srcScheme": "blob:"
+          },
+          {
+            "alt": "Edificios históricos de piedra blanca frente al mar en Vieste, Italia",
+            "naturalWidth": 7952,
+            "naturalHeight": 5304,
+            "srcScheme": "blob:"
+          }
+        ],
+        "metricsSummary": "Métricas reales de optimización Medidas directamente a partir de los Blob descargados y las cabeceras Content-Type recibidas por el navegador. Resultados medidos Tamaño original 21.30 MiB JPEG ·7952 × 5304 Tamaño optimizado 55.3 KiB AVIF ·800 × 534 Bytes ahorrados -21.24 MiB Por cada imagen entregada Reducción 99.7% Respecto a la original Comparación del tamaño de archivos Tamaño original 21.30 MiB Tamaño optimizado 55.3 KiB El tamaño refleja los bytes del contenido Blob descargado desde Cloudinary. El tamaño transferido por red puede variar según cabeceras HTTP o caché. Incluye ahorro por compresión y por redimensionamiento."
+      },
+      "originalResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "contentLengthHeader": "22332504",
+        "receivedBodyBytes": 22332504
+      },
+      "optimizedResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
+        "status": 200,
+        "contentType": "image/avif",
+        "contentLengthHeader": "56678",
+        "receivedBodyBytes": 56678
+      }
+    },
+    {
+      "file": "benchmarks/complementary/screenshots/fig7-chrome-vieste-resized-en.png",
+      "language": "en",
+      "asset": "vieste_italy",
+      "transformation": "c_limit,w_800/q_auto/f_auto",
+      "verifiedDom": {
+        "urlPreview": "",
+        "comparatorImages": [
+          {
+            "alt": "Historic coastal white stone buildings overlooking the sea in Vieste, Italy",
+            "naturalWidth": 800,
+            "naturalHeight": 534,
+            "srcScheme": "blob:"
+          },
+          {
+            "alt": "Historic coastal white stone buildings overlooking the sea in Vieste, Italy",
+            "naturalWidth": 7952,
+            "naturalHeight": 5304,
+            "srcScheme": "blob:"
+          }
+        ],
+        "metricsSummary": "Real Optimization Metrics Measured directly from fetched browser Blob payloads and Content-Type response headers. Measured results Original file size 21.30 MiB JPEG ·7952 × 5304 Optimized file size 55.3 KiB AVIF ·800 × 534 Bytes saved -21.24 MiB Per image delivery Reduction 99.7% Relative to original File size comparison Original file size 21.30 MiB Optimized file size 55.3 KiB Payload size reflects decoded Blob bytes fetched from Cloudinary. Transfer size over HTTP may be slightly smaller due to transport headers/caching. Includes both compression and dimension resizing savings."
+      },
+      "originalResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
+        "status": 200,
+        "contentType": "image/jpeg",
+        "contentLengthHeader": "22332504",
+        "receivedBodyBytes": 22332504
+      },
+      "optimizedResponse": {
+        "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
+        "status": 200,
+        "contentType": "image/avif",
+        "contentLengthHeader": "56678",
+        "receivedBodyBytes": 56678
+      }
     }
   ],
   "observedCloudinaryResponses": [
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/sample",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
       "status": 200,
       "contentType": "image/jxl",
-      "contentLength": "8238"
-    },
-    {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/dup/lounge_q80jpg",
-      "status": 200,
-      "contentType": "image/jxl",
-      "contentLength": "6457"
-    },
-    {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/profile-pic",
-      "status": 200,
-      "contentType": "image/jxl",
-      "contentLength": "3678"
-    },
-    {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/camera-640",
-      "status": 200,
-      "contentType": "image/jxl",
-      "contentLength": "5743"
-    },
-    {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample",
-      "status": 200,
-      "contentType": "image/jxl",
-      "contentLength": "5607"
+      "contentLengthHeader": "37795",
+      "receivedBodyBytes": 37795
     },
     {
       "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
       "status": 200,
       "contentType": "image/avif",
-      "contentLength": "35594"
+      "contentLengthHeader": "35594",
+      "receivedBodyBytes": 35594
     },
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/vieste_italy",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "7208",
+      "receivedBodyBytes": 7208
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/sample",
       "status": 200,
       "contentType": "image/jpeg",
-      "contentLength": "22332504"
+      "contentLengthHeader": "120253",
+      "receivedBodyBytes": 120253
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample-2",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "5719",
+      "receivedBodyBytes": 5719
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/sample",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "8238",
+      "receivedBodyBytes": 8238
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/dup/lounge_q80jpg",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "6457",
+      "receivedBodyBytes": 6457
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/profile-pic",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "3678",
+      "receivedBodyBytes": 3678
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/sample",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "contentLengthHeader": "120253",
+      "receivedBodyBytes": 120253
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/camera-640",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "5743",
+      "receivedBodyBytes": 5743
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLengthHeader": "5607",
+      "receivedBodyBytes": 5607
     },
     {
       "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
       "status": 200,
       "contentType": "image/avif",
-      "contentLength": "56678"
+      "contentLengthHeader": "56678",
+      "receivedBodyBytes": 56678
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "contentLengthHeader": "22332504",
+      "receivedBodyBytes": 22332504
     }
   ]
 }
