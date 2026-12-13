@@ -64,7 +64,7 @@ export class SyntaxHighlighterService {
 
       return result.tokens;
     } catch (error: unknown) {
-      console.error(`[Cloudinary Image Lab] Syntax highlighting failed for ${language}:`, error);
+      console.error(`[Image Lab for Cloudinary] Syntax highlighting failed for ${language}:`, error);
 
       return this.createPlainTokens(code);
     }

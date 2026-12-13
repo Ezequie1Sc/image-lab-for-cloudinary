@@ -60,6 +60,10 @@
 
           {{ 'footer.openSource' | translate }}
         </span>
+
+        <p class="cil-footer-brand-description">
+          {{ 'footer.independenceDisclaimer' | translate }}
+        </p>
       </div>
 
       <!-- Explore -->
@@ -188,17 +192,17 @@
           [attr.textLength]="1200"
           [attr.lengthAdjust]="'spacingAndGlyphs'"
         >
-          CLOUDINARY
+          IMAGE LAB
         </svg:text>
 
         <svg:text
           [attr.x]="0"
           [attr.y]="280"
-          [attr.font-size]="185"
+          [attr.font-size]="150"
           [attr.textLength]="1200"
           [attr.lengthAdjust]="'spacingAndGlyphs'"
         >
-          IMAGE LAB
+          FOR CLOUDINARY
         </svg:text>
       </svg>
     </div>
@@ -206,7 +210,7 @@
     <!-- Bottom bar -->
 
     <div class="cil-footer-bottom">
-      <p class="cil-footer-copyright">© {{ currentYear }} Cloudinary Image Lab</p>
+      <p class="cil-footer-copyright">© {{ currentYear }} Image Lab for Cloudinary</p>
 
       <a
         [href]="externalLinks.developerGithub"
