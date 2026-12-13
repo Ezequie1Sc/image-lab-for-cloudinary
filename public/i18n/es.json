@@ -84,7 +84,7 @@
     "errorTitle": "No se pudo cargar la comparación de imágenes",
     "errorRetry": "Reintentar carga",
     "sameAssetNote": "Ambas vistas renderizan exactamente el mismo recurso de Cloudinary con y sin transformaciones.",
-    "heading": "Comparaci?n de im?genes",
+    "heading": "Comparación de imágenes",
     "modes": {
       "slider": "Deslizador",
       "sideBySide": "Lado a lado"
