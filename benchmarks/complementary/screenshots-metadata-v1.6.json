@@ -1,6 +1,6 @@
 {
   "author": "Orlando Ezequiel Salazar Cruz",
-  "generatedAtUtc": "2026-12-13T03:52:58.996Z",
+  "generatedAtUtc": "2026-12-13T04:22:45.495Z",
   "browser": "Google Chrome",
   "browserVersion": "159.0.8154.58",
   "viewport": "1920x1080",
@@ -20,10 +20,10 @@
   ],
   "observedCloudinaryResponses": [
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/vieste_italy",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/sample",
       "status": 200,
       "contentType": "image/jxl",
-      "contentLength": "7208"
+      "contentLength": "8238"
     },
     {
       "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/dup/lounge_q80jpg",
@@ -32,16 +32,10 @@
       "contentLength": "6457"
     },
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
-      "status": 200,
-      "contentType": "image/avif",
-      "contentLength": "35594"
-    },
-    {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/profile-pic",
       "status": 200,
       "contentType": "image/jxl",
-      "contentLength": "5607"
+      "contentLength": "3678"
     },
     {
       "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/camera-640",
@@ -50,22 +44,28 @@
       "contentLength": "5743"
     },
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/profile-pic",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample",
       "status": 200,
       "contentType": "image/jxl",
-      "contentLength": "3678"
+      "contentLength": "5607"
     },
     {
-      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
       "status": 200,
       "contentType": "image/avif",
-      "contentLength": "56678"
+      "contentLength": "35594"
     },
     {
       "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
       "status": 200,
       "contentType": "image/jpeg",
       "contentLength": "22332504"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
+      "status": 200,
+      "contentType": "image/avif",
+      "contentLength": "56678"
     }
   ]
 }
