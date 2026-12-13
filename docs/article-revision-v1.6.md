@@ -15,7 +15,7 @@
 | Clarify `q_auto` default, `c_limit` vs `c_scale`, `rep = 1`, headers, `demo` cloud | Documented explicitly without assuming cold/warm CDN cache states or attributing timeouts without proof | `docs/benchmark-methodology.md`, `docs/optimization-results.md` |
 | Contextualize 61.70% reduction | Scoped explicitly to the 6 assets with valid original baselines (`n = 30` pairs in Chrome; weighted 60.24%) | `observations-full-chrome.json` |
 | AVIF 30 MP limit & `vieste_italy` resizing | Cited exact `x-cld-error` header and separated `c_limit,w_{1920,1280,800}` resizing results from format-only metrics | `http-headers-probe-v1.6.json`, `vieste-resize-edge.json` |
-| Replace JPEG XL figures (Figs. 6 & 7) | Generated real Chrome 1920×1080 captures with logged MIME type, bytes, and dimensions | `benchmarks/complementary/screenshots/` |
+| Replace JPEG XL figures (Figs. 6 & 7) | Generated 4 real Chrome `1920×1080` captures (EN & ES via native language switcher) with verifiable asset-load assertions and logged MIME type, bytes, and dimensions | `benchmarks/complementary/screenshots/fig{6,7}-chrome-*-{en,es}.png`, `screenshots-metadata-v1.6.json` |
 | Official Cloudinary references + RAÍCES | Added 4 verified Cloudinary doc URLs + RAÍCES (`https://frontend-iche.vercel.app/`) | `docs/benchmark-methodology.md`, `README*.md` |
 
 ---
@@ -40,10 +40,19 @@
 
 ## 4. Proposed Figure Captions (Replacing JPEG XL Figures 6 & 7)
 
-- **Figure 6 (EN):** *Image Lab for Cloudinary in Google Chrome 159 (`1920×1080`) displaying `sample` (`864×576`) optimized with `c_limit,w_800/q_auto/f_auto`, delivering real `image/avif`.*
-- **Figura 6 (ES):** *Image Lab for Cloudinary en Google Chrome 159 (`1920×1080`) mostrando `sample` (`864×576`) optimizado con `c_limit,w_800/q_auto/f_auto`, entregando `image/avif` real.*
-- **Figure 7 (EN):** *Resized delivery of `vieste_italy` (`c_limit,w_800/q_auto/f_auto`) in Google Chrome 159 (`1920×1080`), recovering `image/avif` delivery after raw 42.18 MP AVIF encoding exceeded Cloudinary's 30,000,000-pixel limit.*
-- **Figura 7 (ES):** *Entrega redimensionada de `vieste_italy` (`c_limit,w_800/q_auto/f_auto`) en Google Chrome 159 (`1920×1080`), recuperando la entrega en `image/avif` tras superar el límite de 30,000,000 píxeles en la codificación AVIF sin redimensionar.*
+All four figures are captured at `1920×1080` in Google Chrome 159 (native dark theme) with verifiable DOM and network assertions confirming the active asset (`sample` or `vieste_italy`), exact URL, natural dimensions, delivered `Content-Type`, and received bytes:
+
+- **Figure 6 (EN — `fig6-chrome-sample-en.png`):** *Image Lab for Cloudinary (English UI) in Google Chrome 159 (`1920×1080`) displaying `sample` (`864×576`) optimized with `c_limit,w_800/q_auto/f_auto`, delivering real `image/avif`.*
+- **Figura 6 (ES — `fig6-chrome-sample-es.png`):** *Image Lab for Cloudinary (interfaz en español) en Google Chrome 159 (`1920×1080`) mostrando `sample` (`864×576`) optimizado con `c_limit,w_800/q_auto/f_auto`, entregando `image/avif` real.*
+- **Figure 7 (EN — `fig7-chrome-vieste-resized-en.png`):** *Resized delivery of `vieste_italy` (`c_limit,w_800/q_auto/f_auto`, `800×534` from `7952×5304`) in Google Chrome 159 (`1920×1080`, English UI), recovering `image/avif` delivery after unresized 42.18 MP AVIF encoding exceeded Cloudinary's 30,000,000-pixel limit.*
+- **Figura 7 (ES — `fig7-chrome-vieste-resized-es.png`):** *Entrega redimensionada de `vieste_italy` (`c_limit,w_800/q_auto/f_auto`, `800×534` desde `7952×5304`) en Google Chrome 159 (`1920×1080`, interfaz en español), recuperando la entrega en `image/avif` tras superar el límite de 30,000,000 píxeles en la codificación AVIF sin redimensionar.*
+- **Superseded Earlier Complementary Captures (Not Recommended for Final Article):** `benchmarks/complementary/screenshots/fig6-chrome-sample-f-auto.png` and `benchmarks/complementary/screenshots/fig7-chrome-vieste-resized.png` are preserved strictly as superseded historical complementary evidence and are **not** recommended for publication in the final article; use the four verified EN/ES captures above instead.
+
+### Timeout & `vieste_italy` Original Clarifications (Historical vs. Complementary)
+- **Main V1.3 matrix timeout:** `25 seconds` per request.
+- **V1.3.1 controlled resizing series timeout:** `45 seconds` per request.
+- **V1.3.1 exploratory `vieste_italy` original pilot (`120 seconds`):** Documented strictly as a narrative historical observation (no automated log file exists for that pilot).
+- **Subsequent V1.6.0 complementary capture (`HTTP 200`, `22,332,504` bytes):** During the later V1.6.0 live capture session, `https://res.cloudinary.com/demo/image/upload/vieste_italy` completed with `HTTP 200` (`image/jpeg`, `22,332,504` bytes). This later observation is kept strictly separate from the historical V1.3 dataset and does not modify historical denominators.
 
 ---
 

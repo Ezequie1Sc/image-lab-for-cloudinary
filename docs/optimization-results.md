@@ -96,10 +96,10 @@ $env:VIESTE_REPS="5"; pnpm exec playwright test benchmarks/vieste-recovery.spec.
 - **URL:** `https://res.cloudinary.com/demo/image/upload/q_auto/f_avif/vieste_italy`
 - **HTTP Status:** `400 Bad Request`
 - **Cloudinary Error Header:** `x-cld-error: Cannot encode AVIF with size > 30000000 pixels (requested: 42177408).`
-- **Original Recovery Pilot (120 s timeout):** `https://res.cloudinary.com/demo/image/upload/vieste_italy` timed out after 120 s (`DOMException [TimeoutError]`). Per protocol, retries were stopped and the limitation is documented transparently.
+- **Original Recovery Pilot (120 s timeout, narrative historical observation):** An exploratory attempt against `https://res.cloudinary.com/demo/image/upload/vieste_italy` with a 120-second timeout timed out (`DOMException [TimeoutError]`). This is documented strictly as a narrative historical observation (no automated log file was persisted for that pilot). Per protocol, retries were stopped and `vieste_italy` remained excluded from original-reference percentage calculations in V1.3.
 
 ### 7.3 `vieste_italy` Controlled Resizing Matrix (Separated from V1.3 Baseline)
-*Executed with incremental JSONL checkpointing (`benchmarks/results/vieste-resize-{chrome,edge}.{json,csv,jsonl}`). Edge: 45/45 valid (0 errors); Chrome: 44/45 valid (1 transient timeout). Savings here combine resizing + format compression and are kept separate from format-only metrics.*
+*Executed with incremental JSONL checkpointing (`benchmarks/results/vieste-resize-{chrome,edge}.{json,csv,jsonl}`) under a **45-second** per-request timeout (compared with the **25-second** per-request timeout of the main V1.3 matrix). Edge: 45/45 valid (0 errors); Chrome: 44/45 valid (1 transient timeout). Savings here combine resizing + format compression and are kept separate from format-only metrics.*
 
 | Transformation | Resulting Dimensions | `f_webp,q_auto` (`image/webp`) | `f_avif,q_auto` (`image/avif`) | `f_auto,q_auto` (Delivered MIME) | Decode |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -111,5 +111,7 @@ $env:VIESTE_REPS="5"; pnpm exec playwright test benchmarks/vieste-recovery.spec.
 
 ## 8. V1.6.0 Methodological Clarifications & Complementary HTTP Probe
 - **Repetition 1 Included:** All 5 repetitions (including `rep = 1`) are included in arithmetic means and weighted byte reductions.
+- **Explicit Timeout Schedule:** Main V1.3 matrix = **25 s** per request; V1.3.1 resizing series = **45 s** per request; V1.3.1 exploratory `vieste_italy` original pilot = **120 s** (narrative historical observation only; no automated log file).
+- **Subsequent V1.6.0 Live Capture of `vieste_italy` Original:** In the later V1.6.0 complementary capture session (`benchmarks/complementary/screenshots-metadata-v1.6.json`), `https://res.cloudinary.com/demo/image/upload/vieste_italy` completed with `HTTP 200` (`image/jpeg`, **22,332,504 bytes**). This later observation is documented separately and does **not** alter the historical V1.3/V1.3.1 datasets or denominators.
 - **Complementary HTTP `HEAD` Probe (`benchmarks/complementary/http-headers-probe-v1.6.json`):** Executed separately from the historical V1.3/V1.3.1 datasets (4 `HEAD` requests on existing `demo` URLs). Because `HEAD` does not download the response body, `Content-Length` is reported strictly as a response header and **not** as a new `Blob.size` measurement. Absence of `Age` is **not** interpreted as evidence of an uncached CDN response.
 - **Public `demo` Cloud Scope:** All historical and complementary measurements ran against `res.cloudinary.com/demo`; internal account configuration and credit consumption are not recorded.
