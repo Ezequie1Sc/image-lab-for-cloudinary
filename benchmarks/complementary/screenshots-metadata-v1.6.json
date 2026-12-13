@@ -1,0 +1,71 @@
+{
+  "author": "Orlando Ezequiel Salazar Cruz",
+  "generatedAtUtc": "2026-12-13T03:52:58.996Z",
+  "browser": "Google Chrome",
+  "browserVersion": "159.0.8154.58",
+  "viewport": "1920x1080",
+  "themeNote": "Application uses its native dark theme (no light theme mode exists in the codebase; visual design preserved untouched).",
+  "deliveryMechanism": "Angular 22 SPA served from local production build fetching live res.cloudinary.com/demo payloads via CORS fetch() + blob: ObjectURL.",
+  "captures": [
+    {
+      "file": "benchmarks/complementary/screenshots/fig6-chrome-sample-f-auto.png",
+      "asset": "sample",
+      "transformation": "c_limit,w_800/q_auto/f_auto"
+    },
+    {
+      "file": "benchmarks/complementary/screenshots/fig7-chrome-vieste-resized.png",
+      "asset": "vieste_italy",
+      "transformation": "c_limit,w_800/q_auto/f_auto"
+    }
+  ],
+  "observedCloudinaryResponses": [
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/vieste_italy",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLength": "7208"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/dup/lounge_q80jpg",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLength": "6457"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/sample",
+      "status": 200,
+      "contentType": "image/avif",
+      "contentLength": "35594"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/cld-sample",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLength": "5607"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/camera-640",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLength": "5743"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_fill,h_160,w_240/q_auto/f_auto/v1/docs/profile-pic",
+      "status": 200,
+      "contentType": "image/jxl",
+      "contentLength": "3678"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_800/q_auto/f_auto/vieste_italy",
+      "status": 200,
+      "contentType": "image/avif",
+      "contentLength": "56678"
+    },
+    {
+      "url": "https://res.cloudinary.com/demo/image/upload/vieste_italy",
+      "status": 200,
+      "contentType": "image/jpeg",
+      "contentLength": "22332504"
+    }
+  ]
+}
