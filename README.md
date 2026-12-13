@@ -1,14 +1,22 @@
 <div align="center">
 
-  <img src="public/cloudinary-images/webp/hero.webp" alt="Cloudinary Image Lab — Less weight. Same impact." width="100%" />
+  <img src="public/cloudinary-images/webp/hero.webp" alt="Image Lab for Cloudinary — Less weight. Same impact." width="100%" />
 
-  <h1>Cloudinary Image Lab</h1>
+  <h1>Image Lab for Cloudinary</h1>
 
-  <p><strong>Less weight. Same impact.</strong></p>
+  <p><strong>Interactive Image Optimization &amp; Performance Laboratory</strong></p>
 
   <p>
-    An open-source Angular 22 workbench for exploring, comparing, and scientifically measuring
-    real Cloudinary image optimization transformations.
+    An independent open-source Angular 22 workbench for exploring, comparing, and scientifically
+    measuring real Cloudinary image optimization transformations.
+  </p>
+
+  <p>
+    <em>
+      Image Lab for Cloudinary is an independent educational and experimental project built using
+      Cloudinary's media optimization capabilities. It is not an official Cloudinary product and is
+      not sponsored or endorsed by Cloudinary.
+    </em>
   </p>
 
   <p>
@@ -25,7 +33,7 @@
 
 ## Overview
 
-**Cloudinary Image Lab** is an interactive frontend engineering playground built with **Angular 22**, **TypeScript 6**, **Signals**, **Tailwind CSS 4**, and **Cloudinary**. Instead of relying on synthetic estimates, it downloads real Cloudinary payloads in the browser, negotiates formats via capability-verified `Accept` headers, measures exact `Blob.size` bytes, and compares original vs. optimized assets visually and quantitatively.
+**Image Lab for Cloudinary** is an interactive frontend engineering playground built with **Angular 22**, **TypeScript 6**, **Signals**, **Tailwind CSS 4**, and **Cloudinary**. Instead of relying on synthetic estimates, it downloads real Cloudinary payloads in the browser, negotiates formats via capability-verified `Accept` headers, measures exact `Blob.size` bytes, and compares original vs. optimized assets visually and quantitatively.
 
 ### Key Capabilities
 - **Before & After Comparator:** Interactive slider and side-by-side modes with zoom (up to 400%), pan, keyboard controls, and `blob:` ObjectURL parity with measured payloads.
@@ -111,4 +119,4 @@ Browse the complete engineering documentation in **[docs/README.md](./docs/READM
 ## Author & Maintainer
 
 **Orlando Ezequiel Salazar Cruz** — [GitHub (@Ezequie1Sc)](https://github.com/Ezequie1Sc)
-Built as part of the **Cloudinary Creators** program. Released under the **[MIT License](./LICENSE)**.
+Created independently by Orlando Ezequiel Salazar Cruz (participant in the **Cloudinary Creators** program; this participation does not imply official product affiliation, sponsorship, or endorsement by Cloudinary). Related project: **[RAÍCES](https://frontend-iche.vercel.app/)**. Released under the **[MIT License](./LICENSE)**.

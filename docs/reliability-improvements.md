@@ -1,4 +1,4 @@
-# Reliability Improvements — Cloudinary Image Lab (V1.2)
+# Reliability Improvements — Image Lab for Cloudinary (V1.2)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 

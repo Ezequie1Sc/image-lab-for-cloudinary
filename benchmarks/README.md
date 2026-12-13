@@ -1,4 +1,4 @@
-# Cloudinary Image Lab — Experimental Benchmark Suite (V1.3)
+# Image Lab for Cloudinary — Experimental Benchmark Suite (V1.3)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 

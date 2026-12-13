@@ -1,8 +1,8 @@
-# Contributing to Cloudinary Image Lab
+# Contributing to Image Lab for Cloudinary
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 
-Thank you for your interest in contributing to **Cloudinary Image Lab**.
+Thank you for your interest in contributing to **Image Lab for Cloudinary**.
 
 ## Prerequisites
 - **Node.js:** `^22.22.3`, `^24.15.0`, or `^26.0.0`

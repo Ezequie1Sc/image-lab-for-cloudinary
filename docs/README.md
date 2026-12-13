@@ -1,4 +1,4 @@
-# Documentation Index — Cloudinary Image Lab
+# Documentation Index — Image Lab for Cloudinary
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))  
 **License:** MIT

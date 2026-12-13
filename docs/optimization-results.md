@@ -106,3 +106,10 @@ $env:VIESTE_REPS="5"; pnpm exec playwright test benchmarks/vieste-recovery.spec.
 | `c_limit,w_1920` | `1920×1281` | `461,504 B` (`450.7 KiB`) | `240,871 B` (`235.2 KiB`) | `240,871 B` (`235.2 KiB`, `image/avif`) | `true` |
 | `c_limit,w_1280` | `1280×854` | `231,808 B` (`226.4 KiB`) | `125,336 B` (`122.4 KiB`) | `125,336 B` (`122.4 KiB`, `image/avif`) | `true` |
 | `c_limit,w_800` | `800×534` | `84,656 B` (`82.7 KiB`) | `56,678 B` (`55.3 KiB`) | `56,678 B` (`55.3 KiB`, `image/avif`) | `true` |
+
+---
+
+## 8. V1.6.0 Methodological Clarifications & Complementary HTTP Probe
+- **Repetition 1 Included:** All 5 repetitions (including `rep = 1`) are included in arithmetic means and weighted byte reductions.
+- **Complementary HTTP `HEAD` Probe (`benchmarks/complementary/http-headers-probe-v1.6.json`):** Executed separately from the historical V1.3/V1.3.1 datasets (4 `HEAD` requests on existing `demo` URLs). Because `HEAD` does not download the response body, `Content-Length` is reported strictly as a response header and **not** as a new `Blob.size` measurement. Absence of `Age` is **not** interpreted as evidence of an uncached CDN response.
+- **Public `demo` Cloud Scope:** All historical and complementary measurements ran against `res.cloudinary.com/demo`; internal account configuration and credit consumption are not recorded.

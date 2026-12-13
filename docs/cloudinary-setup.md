@@ -2,7 +2,7 @@
 
 ## Default Demo Configuration
 
-Out of the box, Cloudinary Image Lab uses Cloudinary's public `demo` cloud:
+Out of the box, Image Lab for Cloudinary uses Cloudinary's public `demo` cloud:
 
 ```ts
 // src/environments/environment.ts

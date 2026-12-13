@@ -1,14 +1,22 @@
 <div align="center">
 
-  <img src="public/cloudinary-images/webp/hero.webp" alt="Cloudinary Image Lab — Menos peso. Mismo impacto." width="100%" />
+  <img src="public/cloudinary-images/webp/hero.webp" alt="Image Lab for Cloudinary — Menos peso. Mismo impacto." width="100%" />
 
-  <h1>Cloudinary Image Lab</h1>
+  <h1>Image Lab for Cloudinary</h1>
 
-  <p><strong>Menos peso. Mismo impacto.</strong></p>
+  <p><strong>Interactive Image Optimization &amp; Performance Laboratory</strong></p>
 
   <p>
-    Laboratorio open source desarrollado con Angular 22 para explorar, comparar y medir de forma
-    reproducible la optimización real de imágenes mediante Cloudinary.
+    Laboratorio open source independiente desarrollado con Angular 22 para explorar, comparar y
+    medir de forma reproducible la optimización real de imágenes mediante Cloudinary.
+  </p>
+
+  <p>
+    <em>
+      Image Lab for Cloudinary es un proyecto educativo y experimental independiente desarrollado
+      utilizando las capacidades de optimización multimedia de Cloudinary. No es un producto oficial
+      de Cloudinary ni está patrocinado o respaldado por la empresa.
+    </em>
   </p>
 
   <p>
@@ -25,7 +33,7 @@
 
 ## Descripción general
 
-**Cloudinary Image Lab** es una plataforma interactiva de ingeniería frontend construida con **Angular 22**, **TypeScript 6**, **Signals**, **Tailwind CSS 4** y **Cloudinary**. En lugar de mostrar estimaciones sintéticas, descarga payloads reales en el navegador, negocia formatos mediante cabeceras `Accept` verificadas por capacidad real de decodificación (`createImageBitmap`), mide bytes exactos con `Blob.size` y permite comparar visual y cuantitativamente la imagen original frente a la optimizada.
+**Image Lab for Cloudinary** es una plataforma interactiva de ingeniería frontend construida con **Angular 22**, **TypeScript 6**, **Signals**, **Tailwind CSS 4** y **Cloudinary**. En lugar de mostrar estimaciones sintéticas, descarga payloads reales en el navegador, negocia formatos mediante cabeceras `Accept` verificadas por capacidad real de decodificación (`createImageBitmap`), mide bytes exactos con `Blob.size` y permite comparar visual y cuantitativamente la imagen original frente a la optimizada.
 
 ### Funcionalidades principales
 - **Comparador visual Before & After:** Modos deslizador y lado a lado con zoom (hasta 400%), paneo, navegación por teclado y paridad visual mediante `ObjectURL` (`blob:`).
@@ -89,4 +97,4 @@ Consulta el índice completo en **[docs/README.md](./docs/README.md)** (en ingl�
 ## Autor y mantenedor
 
 **Orlando Ezequiel Salazar Cruz** — [GitHub (@Ezequie1Sc)](https://github.com/Ezequie1Sc)
-Desarrollado como contribución al programa **Cloudinary Creators**. Distribuido bajo **[Licencia MIT](./LICENSE)**.
+Proyecto independiente de Orlando Ezequiel Salazar Cruz (participante del programa **Cloudinary Creators**; esta participación no implica afiliación oficial, patrocinio ni respaldo institucional por parte de Cloudinary). Proyecto relacionado: **[RAÍCES](https://frontend-iche.vercel.app/)**. Distribuido bajo **[Licencia MIT](./LICENSE)**.
