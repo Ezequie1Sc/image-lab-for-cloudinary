@@ -1,4 +1,4 @@
-# Preliminary Benchmark Methodology — Cloudinary Image Lab (V1.3)
+# Preliminary Benchmark Methodology — Image Lab for Cloudinary (V1.3)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 
@@ -29,3 +29,16 @@ Every benchmark row must record:
 - **Image Payload (`Blob.size`):** Uncompressed-transport image file bytes received by the browser.
 - **HTTP Transfer Size:** Over-the-wire bytes including headers and transport compression.
 - **Build Bundle Size:** Angular production compilation output (raw vs. estimated transfer size).
+
+## 5. V1.6.0 Reproducibility Clarifications & Official References
+- **Quality Parameter (`q_auto`):** All V1.3 benchmarks used Cloudinary's default `q_auto` (no `:best`/`:good`/`:eco`/`:low` suffix).
+- **Resizing Mode (`c_limit` vs. `c_scale`):** All resizing experiments (`1920`, `1280`, `800` px) used `c_limit,w_*` placed before `q_auto/f_*`, guaranteeing zero upscaling on smaller assets (unlike `c_scale`, which scales up to match target dimensions).
+- **Repetition Handling:** All 5 repetitions—including repetition 1 (`rep = 1`)—were included in arithmetic means and weighted byte reductions.
+- **Recorded vs. Unrecorded HTTP Headers:** The V1.3 matrix recorded `acceptHeaderSent`, `actualMimeType` (`Content-Type`), `httpStatus`, and `requestDurationMs`. It did **not** record `Save-Data`, `Content-Length`, `Cache-Control`, `Age`, `X-Cache`, or `Via`; therefore, historical requests are **not** classified as cold-cache or warm-cache on the CDN.
+- **Demo Cloud Scope:** Benchmarks ran against Cloudinary's public `demo` cloud (`res.cloudinary.com/demo`). Historical account plan settings and internal format flags on `demo` are not recorded; results must not be generalized to all Cloudinary accounts.
+- **Official Cloudinary References:**
+  - Image Optimization (`f_auto`, `q_auto`): https://cloudinary.com/documentation/image_optimization
+  - Image Format Support (WebP, AVIF, JPEG XL): https://cloudinary.com/documentation/image_format_support
+  - Responsive Images (`w_auto`, `dpr_auto`, `srcset`): https://cloudinary.com/documentation/responsive_images
+  - Resizing and Cropping (`c_limit`, `c_scale`): https://cloudinary.com/documentation/resizing_and_cropping
+- **Related Project:** RAÍCES — https://frontend-iche.vercel.app/

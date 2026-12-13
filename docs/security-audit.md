@@ -1,4 +1,4 @@
-# Security & Privacy Audit — Cloudinary Image Lab (V1.4)
+# Security & Privacy Audit — Image Lab for Cloudinary (V1.4)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 

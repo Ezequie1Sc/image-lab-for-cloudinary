@@ -1,7 +1,7 @@
 # Editorial Plan — DEV Community Technical Article
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))  
-**Provisional Title:** *Engineering Cloudinary Image Lab: A Deep Dive into Image Optimization with Angular 22*  
+**Provisional Title:** *Engineering Image Lab for Cloudinary: A Deep Dive into Image Optimization with Angular 22*
 **Status:** Planning document only (article not yet drafted or published).
 
 ## 1. Narrative Structure

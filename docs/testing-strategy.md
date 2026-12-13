@@ -1,4 +1,4 @@
-# Testing Strategy — Cloudinary Image Lab
+# Testing Strategy — Image Lab for Cloudinary
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
 

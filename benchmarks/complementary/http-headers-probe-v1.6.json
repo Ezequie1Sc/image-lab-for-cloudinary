@@ -1,0 +1,95 @@
+{
+  "experiment": "V1.6.0 Complementary HTTP Header Probe",
+  "note": "Complementary observation only; does not retroactively reconstruct V1.3 benchmark conditions or guarantee zero transformation credit consumption.",
+  "author": "Orlando Ezequiel Salazar Cruz",
+  "github": "Ezequie1Sc",
+  "runtime": "Node.js v24.16.0",
+  "generatedAtUtc": "2026-12-13T03:38:56.897Z",
+  "requestCount": 4,
+  "results": [
+    {
+      "timestampUtc": "2026-12-13T03:38:52.546Z",
+      "method": "HEAD",
+      "url": "https://res.cloudinary.com/demo/image/upload/sample",
+      "requestHeaders": {
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+        "Save-Data": null
+      },
+      "status": 200,
+      "statusText": "OK",
+      "responseHeaders": {
+        "content-type": "image/jpeg",
+        "content-length": "120253",
+        "cache-control": "public, no-transform, max-age=2592000",
+        "age": null,
+        "server-timing": "cld-fastly;dur=62;cpu=1;start=2026-12-13T03:38:53.274Z;desc=miss,rtt;dur=95,content-info;desc=\"width=864,height=576\",cloudinary;dur=20;start=2026-12-13T03:38:53.297Z",
+        "x-cache": null,
+        "via": null,
+        "x-cld-error": null
+      }
+    },
+    {
+      "timestampUtc": "2026-12-13T03:38:53.155Z",
+      "method": "HEAD",
+      "url": "https://res.cloudinary.com/demo/image/upload/q_auto/f_auto/sample",
+      "requestHeaders": {
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+        "Save-Data": null
+      },
+      "status": 200,
+      "statusText": "OK",
+      "responseHeaders": {
+        "content-type": "image/avif",
+        "content-length": "41448",
+        "cache-control": "private, no-transform, max-age=2592000",
+        "age": null,
+        "server-timing": "cld-fastly;dur=127;cpu=2;start=2026-12-13T03:38:54.051Z;desc=miss,rtt;dur=105,content-info;desc=\"width=864,height=576,owidth=864,oheight=576,obytes=120253\",cloudinary;dur=82;start=2026-12-13T03:38:54.076Z",
+        "x-cache": null,
+        "via": null,
+        "x-cld-error": null
+      }
+    },
+    {
+      "timestampUtc": "2026-12-13T03:38:56.324Z",
+      "method": "HEAD",
+      "url": "https://res.cloudinary.com/demo/image/upload/q_auto/f_avif/vieste_italy",
+      "requestHeaders": {
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+        "Save-Data": null
+      },
+      "status": 400,
+      "statusText": "Bad Request",
+      "responseHeaders": {
+        "content-type": "application/octet-stream",
+        "content-length": null,
+        "cache-control": "private, no-transform, no-cache, no-store",
+        "age": null,
+        "server-timing": "cld-fastly;dur=2087;cpu=2;start=2026-12-13T03:38:54.566Z;desc=miss,rtt;dur=139,cloudinary;dur=2047;start=2026-12-13T03:38:54.588Z,cld-id;desc=7b3847555dced0b311ccb1a97ba6f382,cld-error;desc=\"Cannot encode AVIF with size > 30000000 pixels (requested: 42177408).\",transformation;dur=1487",
+        "x-cache": null,
+        "via": null,
+        "x-cld-error": "Cannot encode AVIF with size > 30000000 pixels (requested: 42177408)."
+      }
+    },
+    {
+      "timestampUtc": "2026-12-13T03:38:56.897Z",
+      "method": "HEAD",
+      "url": "https://res.cloudinary.com/demo/image/upload/c_limit,w_1920/q_auto/f_avif/vieste_italy",
+      "requestHeaders": {
+        "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+        "Save-Data": null
+      },
+      "status": 200,
+      "statusText": "OK",
+      "responseHeaders": {
+        "content-type": "image/avif",
+        "content-length": "240871",
+        "cache-control": "private, no-transform, max-age=2592000",
+        "age": null,
+        "server-timing": "cld-fastly;dur=147;cpu=2;start=2026-12-13T03:38:57.794Z;desc=miss,rtt;dur=183,content-info;desc=\"width=1920,height=1281,bytes=240871,format=\\\"avif\\\",owidth=7952,oheight=5304,obytes=22332504,oformat=\\\"jpg\\\",crt=1796882589,ocrt=1731855786,ef=(1,13,17,97)\",cloudinary;dur=103;start=2026-12-13T03:38:57.817Z",
+        "x-cache": null,
+        "via": null,
+        "x-cld-error": null
+      }
+    }
+  ]
+}

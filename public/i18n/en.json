@@ -1,8 +1,8 @@
 {
   "meta": {
-    "homeTitle": "Cloudinary Image Lab — Less weight. Same impact.",
-    "labTitle": "Interactive Lab — Cloudinary Image Lab",
-    "docsTitle": "Documentation — Cloudinary Image Lab",
+    "homeTitle": "Image Lab for Cloudinary — Less weight. Same impact.",
+    "labTitle": "Interactive Lab — Image Lab for Cloudinary",
+    "docsTitle": "Documentation — Image Lab for Cloudinary",
     "description": "Explore intelligent Cloudinary image transformations in Angular 22 with real optimization metrics and interactive Before & After comparison."
   },
   "navigation": {
@@ -58,7 +58,7 @@
   },
   "imageLab": {
     "eyebrow": "INTERACTIVE WORKBENCH",
-    "title": "Cloudinary Image Lab",
+    "title": "Image Lab for Cloudinary",
     "subtitle": "Select a verified Cloudinary demo asset, tune transformations, and inspect real optimization metrics.",
     "cloudLabel": "Active Cloud",
     "demoCloudNote": "Using public Cloudinary demo cloud",
@@ -237,7 +237,7 @@
       },
       "metrics": {
         "title": "Interpreting Optimization Metrics",
-        "body": "Cloudinary Image Lab fetches both the untransformed original and the transformed resource via the Fetch API, measuring Blob.size and reading the actual Content-Type header. This guarantees metrics match what the browser actually receives."
+        "body": "Image Lab for Cloudinary fetches both the untransformed original and the transformed resource via the Fetch API, measuring Blob.size and reading the actual Content-Type header. This guarantees metrics match what the browser actually receives."
       },
       "usingLab": {
         "title": "Using the Image Lab",
@@ -323,7 +323,7 @@
     "emptyStateDescription": "Choose another category to explore verified Cloudinary demo assets."
   },
   "footer": {
-    "title": "Cloudinary Image Lab",
+    "title": "Image Lab for Cloudinary",
     "builtWith": "Built with Angular and Cloudinary",
     "developerLabel": "Developed by",
     "links": {
@@ -341,7 +341,8 @@
       "explore": "Explore",
       "technology": "Technology",
       "project": "Project"
-    }
+    },
+    "independenceDisclaimer": "Image Lab for Cloudinary is an independent educational and experimental project built using Cloudinary's media optimization capabilities. It is not an official Cloudinary product and is not sponsored or endorsed by Cloudinary."
   },
   "accessibility": {
     "skipToContent": "Skip to main content",

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "homeTitle": "Cloudinary Image Lab — Menos peso. Mismo impacto.",
-    "labTitle": "Laboratorio Interactivo — Cloudinary Image Lab",
-    "docsTitle": "Documentación — Cloudinary Image Lab",
+    "homeTitle": "Image Lab for Cloudinary — Menos peso. Mismo impacto.",
+    "labTitle": "Laboratorio Interactivo — Image Lab for Cloudinary",
+    "docsTitle": "Documentación — Image Lab for Cloudinary",
     "description": "Explora transformaciones inteligentes de imágenes con Cloudinary y Angular 22 con métricas reales de optimización y comparador interactivo Before & After."
   },
   "navigation": {
@@ -58,7 +58,7 @@
   },
   "imageLab": {
     "eyebrow": "ENTORNO INTERACTIVO",
-    "title": "Cloudinary Image Lab",
+    "title": "Image Lab for Cloudinary",
     "subtitle": "Selecciona una imagen de demostración verificada de Cloudinary, ajusta las transformaciones y consulta métricas reales.",
     "cloudLabel": "Cloud activo",
     "demoCloudNote": "Usando el entorno público de demostración de Cloudinary",
@@ -84,7 +84,7 @@
     "errorTitle": "No se pudo cargar la comparación de imágenes",
     "errorRetry": "Reintentar carga",
     "sameAssetNote": "Ambas vistas renderizan exactamente el mismo recurso de Cloudinary con y sin transformaciones.",
-    "heading": "Comparaci?n de im?genes",
+    "heading": "Comparación de imágenes",
     "modes": {
       "slider": "Deslizador",
       "sideBySide": "Lado a lado"
@@ -237,7 +237,7 @@
       },
       "metrics": {
         "title": "Cómo interpretar las métricas",
-        "body": "Cloudinary Image Lab descarga tanto la imagen original como la transformada mediante Fetch API, midiendo Blob.size y leyendo la cabecera Content-Type real. Así se garantiza que las métricas coincidan con la representación recibida."
+        "body": "Image Lab for Cloudinary descarga tanto la imagen original como la transformada mediante Fetch API, midiendo Blob.size y leyendo la cabecera Content-Type real. Así se garantiza que las métricas coincidan con la representación recibida."
       },
       "usingLab": {
         "title": "Cómo utilizar el laboratorio",
@@ -323,7 +323,7 @@
     "emptyStateDescription": "Selecciona otra categoría para explorar imágenes de demostración verificadas de Cloudinary."
   },
   "footer": {
-    "title": "Cloudinary Image Lab",
+    "title": "Image Lab for Cloudinary",
     "builtWith": "Desarrollado con Angular y Cloudinary",
     "developerLabel": "Desarrollado por",
     "links": {
@@ -341,7 +341,8 @@
       "explore": "Explorar",
       "technology": "Tecnología",
       "project": "Proyecto"
-    }
+    },
+    "independenceDisclaimer": "Image Lab for Cloudinary es un proyecto educativo y experimental independiente desarrollado utilizando las capacidades de optimización multimedia de Cloudinary. No es un producto oficial de Cloudinary ni está patrocinado o respaldado por la empresa."
   },
   "accessibility": {
     "skipToContent": "Saltar al contenido principal",

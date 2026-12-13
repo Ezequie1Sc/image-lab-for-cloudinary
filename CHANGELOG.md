@@ -6,6 +6,11 @@ All notable engineering changes to **Cloudinary Image Lab** are documented in th
 
 ## [Unreleased]
 
+### V1.6.0 — Technical Review & Experimental Reproducibility
+- Adopted independent project identity **Image Lab for Cloudinary** (*Interactive Image Optimization & Performance Laboratory*) with bilingual (EN/ES) independence declaration across UI, SEO metadata, and documentation.
+- Added reproducibility clarifications (`q_auto` default, `c_limit` vs. `c_scale`, `rep = 1` inclusion, recorded vs. unrecorded HTTP headers, public `demo` cloud scope), official Cloudinary documentation references, and RAÍCES reference.
+- Added complementary 4-request HTTP `HEAD` header probe (`benchmarks/complementary/http-headers-probe-v1.6.json`), Chrome 159 1920×1080 illustrative captures (`benchmarks/complementary/screenshots/`), and bilingual editorial revision guide (`docs/article-revision-v1.6.md`).
+
 ### Added
 - Reproducible cross-browser benchmark suite (`benchmarks/`) evaluating 7 verified Cloudinary demo assets across Google Chrome and Microsoft Edge (370 main-matrix observations + SHA-256 manifest).
 - Incremental JSONL checkpointing and resumable execution (`IncrementalCheckpointStore`).

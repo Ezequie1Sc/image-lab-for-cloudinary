@@ -1,5 +1,5 @@
 /**
- * Reproducible SVG chart generator for Cloudinary Image Lab (V1.5).
+ * Reproducible SVG chart generator for Image Lab for Cloudinary (V1.5).
  * Reads verified JSON datasets directly from `benchmarks/results/` and
  * `performance/lighthouse/` with zero external dependencies.
  *

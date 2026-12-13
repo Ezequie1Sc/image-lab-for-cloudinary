@@ -1,4 +1,4 @@
-# Accessibility Audit — Cloudinary Image Lab (V1.4)
+# Accessibility Audit — Image Lab for Cloudinary (V1.4)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))  
 **Scope:** `/`, `/lab`, `/docs` across Google Chrome `159.0.8154.58` and Microsoft Edge `158.0.4370.61`

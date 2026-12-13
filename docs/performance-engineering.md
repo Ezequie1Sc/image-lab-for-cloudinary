@@ -1,4 +1,4 @@
-# Performance Engineering Audit — Cloudinary Image Lab (V1.4)
+# Performance Engineering Audit — Image Lab for Cloudinary (V1.4)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))  
 **Tooling:** `lighthouse 13.7.0`, Google Chrome `159.0.8154.58` (local production build `dist/cloudinary-image-lab/browser` served on `127.0.0.1:4300`)

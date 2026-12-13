@@ -1,4 +1,4 @@
-# Engineering Audit — Cloudinary Image Lab (V1.1 → V1.2)
+# Engineering Audit — Image Lab for Cloudinary (V1.1 → V1.2)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))  
 **Baseline Reference:** V1.1 Technical Audit (`Angular 22.3.0`, `TypeScript 6.0.3`, `Node.js 24.16.0`, `pnpm 12.23.0`, `Vitest 3.2.7`)

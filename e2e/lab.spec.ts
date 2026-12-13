@@ -20,7 +20,7 @@ const VIEWPORTS = [
   { width: 1920, height: 1080 },
 ] as const;
 
-test.describe('Cloudinary Image Lab — Deterministic E2E (V1.2.1)', () => {
+test.describe('Image Lab for Cloudinary — Deterministic E2E (V1.2.1)', () => {
   test.beforeEach(async ({ page }) => {
     await page.route('https://res.cloudinary.com/**', async (route) => {
       const url = route.request().url();

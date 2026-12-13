@@ -49,6 +49,14 @@ describe('LanguageService & i18n parity', () => {
     expect(enKeys.length).toBeGreaterThan(50);
   });
 
+  it('contains no UTF-8 replacement characters or corrupted mid-word question marks in en.json or es.json', () => {
+    const serialized = [JSON.stringify(enTranslations), JSON.stringify(esTranslations)];
+    for (const content of serialized) {
+      expect(content).not.toContain('\uFFFD');
+      expect(content).not.toMatch(/[a-zA-Z]\?[a-zA-Z]/);
+    }
+  });
+
   it('switches language dynamically, updates document lang, and persists to localStorage', async () => {
     const promise = service.setLanguage('es');
 
