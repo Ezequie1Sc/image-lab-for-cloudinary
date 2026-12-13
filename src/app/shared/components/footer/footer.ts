@@ -22,7 +22,7 @@ export class FooterComponent {
 
   protected readonly currentYear = new Date().getFullYear();
 
-  protected readonly repositoryUrl = 'https://github.com/Ezequie1Sc/cloudinary-image-lab';
+  protected readonly repositoryUrl = 'https://github.com/Ezequie1Sc/image-lab-for-cloudinary';
 
   protected readonly technologies = [
     {

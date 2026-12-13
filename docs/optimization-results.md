@@ -1,7 +1,7 @@
 # Optimization Results & Reproducible Benchmarks (V1.3)
 
 **Author & Maintainer:** Orlando Ezequiel Salazar Cruz ([Ezequie1Sc](https://github.com/Ezequie1Sc))
-**Repository:** [Ezequie1Sc/cloudinary-image-lab](https://github.com/Ezequie1Sc/cloudinary-image-lab)
+**Repository:** [Ezequie1Sc/image-lab-for-cloudinary](https://github.com/Ezequie1Sc/image-lab-for-cloudinary)
 **Commit Base:** `ff470f7` (`feat/v1.3-experimental-benchmark-suite`)
 
 ---
