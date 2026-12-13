@@ -47,7 +47,11 @@
 
 ---
 
-## 5. Verified Official References
+## 5. Verified JPEG XL Observation (Chrome 159 Complementary Capture)
+- **Verified Observation:** During the V1.6.0 Chrome `159.0.8154.58` capture (`benchmarks/complementary/screenshots-metadata-v1.6.json`), gallery thumbnail `<img>` requests (`c_fill,h_160,w_240/q_auto/f_auto/...`) received `Content-Type: image/jxl`, whereas comparator `fetch()` requests (`c_limit,w_800/q_auto/f_auto/sample` and `vieste_italy`, sent with explicit `Accept: image/avif,image/webp,image/apng,image/*,*/*;q=0.8`) received `Content-Type: image/avif`.
+- **Distinction Between Observation and Hypothesis:** Because the two request groups also differed in URL parameters (`c_fill,h_160,w_240` vs. `c_limit,w_800`), request context (`<img>` vs. `fetch()`), and `Accept` header, causality is not attributed solely to `fetch()` vs. `<img>`, and this observation does **not** retroactively prove the exact origin of earlier article screenshots.
+
+## 6. Verified Official References
 - Cloudinary Image Optimization (`f_auto`, `q_auto`): https://cloudinary.com/documentation/image_optimization
 - Cloudinary Image Format Support (WebP, AVIF, JPEG XL): https://cloudinary.com/documentation/image_format_support
 - Cloudinary Responsive Images (`w_auto`, `dpr_auto`, `srcset`): https://cloudinary.com/documentation/responsive_images
